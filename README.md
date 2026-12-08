@@ -81,14 +81,34 @@ En esta primera etapa, el programa solicita los datos de las tres computadoras: 
 
 Al seleccionar la primera opción del menú, el sistema muestra la información de las tres computadoras registradas, incluyendo sus códigos, marcas, memoria RAM y estado actual.
 
-![Captura 2 - Visualización de equipos](captura2.webp)
+<img width="350" height="431" alt="IMAGEN 2" src="https://github.com/user-attachments/assets/d84f6ba7-22ac-4023-a67f-dcce634c6ebd" />
+
 
 ### Captura 3. Selección y consulta de una computadora
 
 En esta etapa se selecciona una computadora específica de la lista. En la prueba realizada se eligió el equipo PC002, marca Dell, y se utilizó la opción de mostrar información para consultar sus características y estado.
 
-![Captura 3 - Selección y consulta de equipo](captura3.webp)
+<img width="319" height="429" alt="IMAGEN 3" src="https://github.com/user-attachments/assets/2eba251a-1011-47ba-96cc-bd05448fee2b" />
+
 
 ### Captura 4. Finalización del programa
 
-Finalmente,
+Finalmente, se selecciona la opción número tres del menú principal para salir del sistema. El programa muestra un mensaje de despedida y finaliza su ejecución correctamente.
+
+<img width="834" height="167" alt="IMAGEN 4" src="https://github.com/user-attachments/assets/7ef2e12b-4c94-4780-abf5-e6201a79d20d" />
+
+6. Herramientas y recursos utilizados
+
+Para desarrollar este proyecto se utilizaron las siguientes herramientas:
+
+Lenguaje de programación: C++.
+
+Entorno de desarrollo: Microsoft Visual Studio.
+
+Librerías: <iostream>, <vector>, <string> y <limits>.
+
+7. Conclusión
+
+Con la realización de este proyecto se logró desarrollar un sistema sencillo para administrar las computadoras de un laboratorio de informática. Mediante la programación en C++ se aplicaron los conocimientos sobre clases, objetos, atributos privados, constructores, métodos y vectores.
+
+Este ejercicio permitió comprender cómo la programación orientada a objetos puede utilizarse para resolver situaciones de la vida real, facilitando el registro, la consulta y el control de los equipos de un laboratorio.
